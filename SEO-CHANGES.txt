@@ -1,0 +1,15 @@
+AASH LOGISTICS - SEO UPDATE NOTES
+
+Changes made:
+1. Updated homepage, About Us, Services and Network page SEO title/description copy in src/config/seo.config.ts.
+2. Added the 17 supplied target-location phrases to the Network page keyword planning field. These are not injected into a meta keywords tag and should only be used in visible copy for locations the business genuinely serves.
+3. Removed the meta keywords tag from runtime SEO handling. Google Search does not use this tag for ranking.
+4. Corrected the social/schema logo image URL to /logo.jpg and added the logo file at public/logo.jpg.
+5. Existing routes, page components, styling and functionality were not intentionally changed.
+
+Important before publishing:
+- Confirm the official public brand/legal name (Aash Cargo Carrier vs Aash Logistics), address, phone, founding year, founder and which listed locations are actual branches versus service coverage.
+- The Network page must not describe every target location as a branch. Add location phrases naturally in visible page content only where service is genuinely available.
+- The supplied PageSpeed report is desktop-only; run mobile PageSpeed after deployment.
+- This project is a Vite React SPA. Metadata currently updates in the browser after the app loads. For stronger crawler/social-preview reliability, consider server-side rendering or prerendering existing public routes as a separate implementation.
+- Build verification could not be completed in this environment because the uploaded node_modules is missing the platform-specific Rolldown native binding. Run `npm ci` and `npm run build` in your development environment before deployment.
